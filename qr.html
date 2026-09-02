@@ -15,9 +15,10 @@
             margin: 0;
             padding: 0;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            justify-content: flex-start;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
         }
         .container {
             background-color: #fff;
@@ -26,6 +27,7 @@
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
             max-width: 400px;
             width: 100%;
+            margin-top: 20px;
         }
         h1 {
             text-align: center;
@@ -105,6 +107,14 @@
     </style>
 </head>
 <body>
+    <script
+  src="https://cdn.jsdelivr.net/gh/clashrelated/nepal-relief-banner@1.0.2/banner.min.js"
+  integrity="sha384-zsV61Tmn6kfxMnauiuGMOgbTqBC6qhHBy/x0ne2M0sSSoK3q+xTlPs3ZMC8W/SUp"
+  crossorigin="anonymous"
+  data-position="sticky"
+  data-theme="auto"
+></script>
+
     <div class="container">
         <h1>Bank QR Code Generator</h1>
         <form id="qrForm" action="/generate_qr" method="POST">
