@@ -9,13 +9,18 @@ visited:
   - Bhaktapur
   - Lalitpur
   - Chitwan
+  - Rupendehi
+  - Gulmi
+  - Arghakhanchi
+  - Baglung
+  - Makwanpur
 
 places:
   - name: Swayambhunath
     lat: 27.7149
     lon: 85.2904
     date: 2024-03
-    category: Temple
+    category: Heritage
     note: The monkey temple. Go early for the sunrise over the valley.
 
   - name: Phewa Lake
@@ -37,27 +42,29 @@ places:
     lon: 85.4278
     date: 2023-10
     category: Heritage
-  - name: Sarangkot
-    lat: 28.2439
-    lon: 83.9486
-    date: 2025-01
-    category: Nature
-    note: Sunrise over Annapurna and Machhapuchhre.
-  - name: Ilam Tea Gardens
-    lat: 26.9094
-    lon: 87.9282
-    date: 2022-04
-    category: Nature
-  - name: Kyangjin Ri
+  - name: Kyangjin Ri, Langtang
     lat: 28.217825985691857
     lon: 85.57121294468861
     date: 2026-01-24
-    category: Nature
+    category: Trek
 
-  - name: Mustang
+  - name: Muktinath, Mustang
     lat: 28.8169
     lon: 83.8718
     date: 2017-01-10
-    category: Nature
+    category: Trek
     note: Went with my school friends and had amazing experience. 
+    
+  - name: Lattaramveshwar Mahadev
+    lat: 27.472235136923878
+    lon: 85.22525875254225
+    date: 2025-10
+    category: Hike
+
+  - name: Manakamana Temple
+    lat: 27.90446907602371, 
+    lon: 84.58409738561798
+    date: 2025-01-10
+    category: Temple
+    note: Went with my family.  
 
